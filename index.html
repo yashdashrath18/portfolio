@@ -6,161 +6,146 @@
 <meta name="description" content="Yash Dashrath is a software developer in Pune building offline-first apps, games and open-source tools in TypeScript and React Native.">
 <title>Yash Dashrath | Software Developer</title>
 <style>
-:root{--lav:#C3B2EC;--card:#FAF8FF;--ink:#1C1637;--muted:#655E82;--purple:#6C3CE9;--line:#E4DCF8}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--lav);background-image:radial-gradient(rgba(255,255,255,.95) 2px,transparent 2.5px);background-size:34px 34px}
-a{color:inherit}a:focus-visible{outline:3px solid var(--purple);outline-offset:3px;border-radius:8px}
-.layout{max-width:1240px;margin:0 auto;padding:28px 22px 70px;display:grid;grid-template-columns:360px 1fr;gap:28px;align-items:start}
-.rail{position:sticky;top:28px;background:var(--card);border-radius:36px;padding:34px;box-shadow:0 18px 0 rgba(90,70,160,.14)}
-.blob{width:92px;height:92px;background:var(--purple);border-radius:46% 54% 52% 48%/48% 46% 54% 52%;position:relative;box-shadow:0 12px 0 rgba(90,70,160,.25);margin-bottom:24px;transition:transform .25s}
-.blob:hover{transform:translateY(-3px) rotate(-2deg)}
-.blob:before,.blob:after{content:"";position:absolute;top:32px;width:13px;height:13px;background:#fff;border-radius:50%}.blob:before{left:26px}.blob:after{right:26px}
-.blob i{position:absolute;left:30px;right:30px;top:48px;height:22px;border-bottom:5px solid #fff;border-radius:50%}
-h1{font-size:52px;line-height:.95;letter-spacing:-.04em;margin:0 0 12px}.role{font-size:22px;font-weight:900;color:var(--purple);margin:0 0 14px}
-p{color:var(--muted);line-height:1.65;font-size:17px}.pitch{font-size:19px;color:var(--ink)}
-.jump{display:grid;gap:8px;margin:28px 0}.jump a{text-decoration:none;font-weight:900;padding:12px 16px;border-radius:999px;background:#fff;box-shadow:0 5px 0 rgba(90,70,160,.14);transition:transform .18s}
-.jump a:hover{transform:translateX(4px);color:var(--purple)}
-.social{display:flex;flex-wrap:wrap;gap:10px}.pill{display:inline-flex;border-radius:999px;padding:10px 16px;background:#E8E1FF;color:var(--purple);text-decoration:none;font-weight:900;transition:transform .18s}
-.pill:hover{transform:translateY(-2px)}.pill.primary{background:var(--purple);color:#fff}
-main{display:grid;gap:28px}.card{background:var(--card);border-radius:36px;padding:34px;box-shadow:0 18px 0 rgba(90,70,160,.14)}
-.hero{padding:20px}.hero img{width:100%;height:auto;display:block;border-radius:28px}
-.sentence{font-size:clamp(34px,5vw,58px);line-height:1.05;letter-spacing:-.035em;font-weight:900;margin:28px 12px 8px}
-.sentence em{font-style:normal;color:var(--purple)}
-.tag{display:inline-block;background:var(--purple);color:#fff;border-radius:999px;padding:8px 16px;font-weight:900;letter-spacing:.06em;font-size:12px;text-transform:uppercase}
-h2{font-size:clamp(32px,4.5vw,50px);letter-spacing:-.03em;margin:14px 0 10px}h3{font-size:25px;margin:0 0 8px}
-.case{display:grid;grid-template-columns:150px 1fr;gap:22px;padding:24px 0;border-top:2px solid var(--line)}
-.case:first-of-type{border-top:0}.when{color:var(--purple);font-weight:900;text-transform:uppercase;letter-spacing:.06em;font-size:12px;padding-top:8px}
-.case a{font-weight:900;color:var(--purple);text-decoration:none}.case a:hover{text-decoration:underline}
-.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}.chip{background:#E8E1FF;color:var(--purple);border-radius:999px;padding:6px 12px;font-weight:800;font-size:13px}
-.index{display:grid;grid-template-columns:1fr 1fr;gap:0 28px}.index a{display:flex;justify-content:space-between;gap:16px;padding:15px 4px;border-top:2px solid var(--line);text-decoration:none;font-weight:800;transition:transform .18s}
-.index a:hover{transform:translateX(4px);color:var(--purple)}.index span{color:var(--muted);font-weight:700;text-align:right}
-.now{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.now div{background:#fff;border:2px solid var(--line);border-radius:26px;padding:22px;box-shadow:0 8px 0 rgba(90,70,160,.1)}
-.now b{font-size:34px;display:block}.now p{margin:6px 0 0}
-footer{color:var(--ink);font-weight:800;text-align:center;padding:6px}
-@media(max-width:900px){.layout{grid-template-columns:1fr}.rail{position:static}.case{grid-template-columns:1fr;gap:6px}.index,.now{grid-template-columns:1fr}h1{font-size:44px}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}.blob:hover,.jump a:hover,.pill:hover,.index a:hover{transform:none}}
+:root{--bg:#111;--panel:#191919;--panel2:#202020;--ink:#fff;--muted:#b8b8b8;--orange:#ff5a00;--orange2:#ff2d00;--line:#2c2c2c}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:inherit}a:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+.wrap{max-width:1280px;margin:0 auto;padding:24px 22px 80px}
+.hero{border-radius:28px;overflow:hidden;background:radial-gradient(circle at 78% 20%,#ffb03a 0,#ff5a00 34%,#d81e00 68%,#7a0d00 100%);min-height:720px;position:relative;padding:34px}
+nav{display:flex;justify-content:space-between;align-items:center;gap:18px;position:relative;z-index:3}
+.logo{font-weight:900;font-size:22px}.logo span{color:#ffd2b8}
+.navlinks{display:flex;gap:26px;align-items:center;font-weight:700}.navlinks a{text-decoration:none}
+.btn{display:inline-flex;align-items:center;gap:12px;background:#fff;color:#111;border-radius:999px;padding:12px 18px;text-decoration:none;font-weight:900;transition:transform .18s}
+.btn i{width:28px;height:28px;border-radius:50%;background:var(--orange);display:grid;place-items:center;color:#fff;font-style:normal}
+.btn:hover{transform:translateY(-2px)}.btn.orange{background:var(--orange);color:#fff}.btn.orange i{background:#fff;color:var(--orange)}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:30px;align-items:center;margin-top:90px;position:relative;z-index:2}
+.eyebrow{color:#ffe1d1;font-weight:800;margin:0 0 14px}
+h1{font-size:clamp(64px,9vw,132px);line-height:.92;letter-spacing:-.05em;margin:0}
+.hero-side{max-width:360px;margin-left:auto}.hero-side b{font-size:28px;line-height:1.15;display:block}.hero-side p{color:#ffe1d1}
+.hero-img{width:100%;border-radius:24px;display:block;box-shadow:0 30px 80px rgba(0,0,0,.35)}
+.hero-meta{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:70px;position:relative;z-index:2}
+.hero-meta div{border-top:1px solid rgba(255,255,255,.35);padding-top:14px}.hero-meta span{color:#ffd2b8;font-weight:900}.hero-meta p{color:#fff;margin:6px 0 0;font-weight:700}
+section{padding:86px 0 0}.label{color:var(--orange);font-weight:900;margin:0 0 16px}
+h2{font-size:clamp(42px,6vw,76px);line-height:1;letter-spacing:-.04em;margin:0 0 20px}
+h3{font-size:30px;margin:0 0 10px;letter-spacing:-.02em}
+p{color:var(--muted);font-size:18px;line-height:1.65}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:start}
+.about-img{width:100%;border-radius:24px;display:block}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:26px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:24px;padding:28px;transition:transform .2s,border-color .2s}
+.card:hover{transform:translateY(-4px);border-color:#4a2a18}
+.card img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:18px;display:block;margin-bottom:22px;background:#222}
+.status{color:var(--orange);font-weight:900;text-transform:uppercase;letter-spacing:.06em;font-size:12px}
+.card a{font-weight:900;text-decoration:none}.card a:hover{color:var(--orange)}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}.chip{border:1px solid var(--line);border-radius:999px;padding:7px 12px;color:#ddd;font-weight:700;font-size:13px}
+.list{display:grid;gap:14px}.row{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:24px;display:flex;justify-content:space-between;gap:20px;align-items:center;text-decoration:none;transition:transform .18s}
+.row:hover{transform:translateX(4px)}.row span{color:var(--muted)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.stat{background:var(--panel);border-radius:24px;padding:30px}.stat.hot{background:linear-gradient(160deg,#ff7a00,#ff2d00)}
+.stat b{font-size:58px;display:block;letter-spacing:-.04em}.stat p{color:#ddd}
+.cta{background:radial-gradient(circle at 80% 10%,#ff8a00,#ff2d00 55%,#8f1200);border-radius:28px;padding:54px;margin-top:86px}
+.cta p{color:#ffe1d1;max-width:620px}
+footer{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;color:var(--muted);padding:36px 0 0}
+@media(max-width:900px){.hero-grid,.split,.grid,.stats{grid-template-columns:1fr}.hero-meta{grid-template-columns:1fr 1fr}.navlinks a:not(.btn){display:none}.hero{padding:24px;min-height:auto}.hero-side{margin:0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}.btn:hover,.card:hover,.row:hover{transform:none}}
 </style>
 </head>
 <body>
-<div class="layout">
-<aside class="rail">
-<div class="blob" aria-hidden="true"><i></i></div>
-<h1>Yash Dashrath</h1>
-<p class="role">Software Developer</p>
-<p class="pitch">I build offline-first apps, games and open-source tools in TypeScript and React Native.</p>
-<p>Pune, India. Open to tech internships and product collaborations.</p>
-<nav class="jump" aria-label="Sections">
-<a href="#work">Selected work</a><a href="#builds">All builds</a><a href="#open-source">Open source</a><a href="#now">Now</a><a href="#contact">Contact</a>
+<div class="wrap">
+<header class="hero">
+<nav>
+<div class="logo">Yash<span>.</span>dev</div>
+<div class="navlinks"><a href="#about">About</a><a href="#work">Projects</a><a href="#builds">Builds</a><a class="btn" href="#contact">Get in touch <i>↗</i></a></div>
 </nav>
-<div class="social">
-<a class="pill primary" href="https://github.com/yashdashrath18">GitHub</a>
-<a class="pill" href="https://www.linkedin.com/in/yash-dashrath">LinkedIn</a>
-<a class="pill" href="https://x.com/yashdashrath">X</a>
-<a class="pill" href="https://www.instagram.com/madebyyassh/">@madebyyassh</a>
+<div class="hero-grid">
+<div>
+<p class="eyebrow">Hey, I'm Yash, a</p>
+<h1>Software<br>Developer</h1>
 </div>
-</aside>
-
-<main>
-<header class="card hero">
-<img src="assets/profile-banner-3d-ad.png" alt="21 app logos as glossy 3D blocks in a miniature-world scene">
-<p class="sentence">Yash Dashrath builds <em>offline-first software</em> that works without an account, a server or a signal.</p>
-<p style="margin:0 12px 10px">21 real builds. Honest status on every one. Phone testing and store release are pending where marked, and nothing here claims users, downloads or revenue.</p>
+<div>
+<img class="hero-img" src="assets/profile-banner-3d-ad.png" alt="21 app logos as glossy 3D blocks">
+<div class="hero-side" style="margin-top:24px">
+<b>Great software should feel invisible.</b>
+<p>Offline-first apps, games and open-source tools. No account, no server, no signal needed.</p>
+</div>
+</div>
+</div>
+<div class="hero-meta">
+<div><span>/01</span><p>Native Apps</p></div>
+<div><span>/02</span><p>Games</p></div>
+<div><span>/03</span><p>Open Source</p></div>
+<div><span>/04</span><p>Developer Tools</p></div>
+</div>
 </header>
 
-<section class="card" id="work">
-<span class="tag">Selected work</span>
-<h2>Three to six projects, with outcomes.</h2>
-
-<article class="case"><div class="when">App · Testing pending</div><div>
-<h3><a href="https://github.com/yashdashrath18/thick">Thick</a></h3>
-<p>ASMR calculator where every key press answers with sound and haptics. Rebuilt native, locally verified, release-build phone test still owed.</p>
-<div class="chips"><span class="chip">TypeScript</span><span class="chip">React Native</span><span class="chip">Expo</span></div></div></article>
-
-<article class="case"><div class="when">App · Testing pending</div><div>
-<h3><a href="https://github.com/yashdashrath18/arxlo">Arxlo</a></h3>
-<p>Research reader for arXiv papers, public-domain books and RSS, with highlights, notes, collections and offline saving. Built and locally verified; device testing pending.</p>
-<div class="chips"><span class="chip">TypeScript</span><span class="chip">React Native</span><span class="chip">Offline saving</span></div></div></article>
-
-<article class="case"><div class="when">App · Testing pending</div><div>
-<h3><a href="https://github.com/yashdashrath18/ruvlo">Ruvlo</a></h3>
-<p>32 offline tools in one native app. Built locally; device testing pending.</p>
-<div class="chips"><span class="chip">TypeScript</span><span class="chip">React Native</span><span class="chip">32 tools</span></div></div></article>
-
-<article class="case"><div class="when">Game · Private</div><div>
-<h3>Harvest Lane 3D</h3>
-<p>Original 3D farming and market tycoon. Private while it moves toward store release, so there is no public play link and no public source.</p>
-<div class="chips"><span class="chip">Three.js</span><span class="chip">TypeScript</span><span class="chip">Private development</span></div></div></article>
-
-<article class="case"><div class="when">Game · Playtest pending</div><div>
-<h3><a href="https://github.com/yashdashrath18/bitevlo">Bitevlo</a></h3>
-<p>Manual clutch driving game built around the bite point. Built locally; phone playtest pending.</p>
-<div class="chips"><span class="chip">Three.js</span><span class="chip">TypeScript</span></div></div></article>
-
-<article class="case"><div class="when">App · Testing pending</div><div>
-<h3><a href="https://github.com/yashdashrath18/xevlo">Xevlo</a></h3>
-<p>Offline Pomodoro focus timer with presets, ambient sound mixing, tasks and stats.</p>
-<div class="chips"><span class="chip">TypeScript</span><span class="chip">React Native</span><span class="chip">Expo</span></div></div></article>
-</section>
-
-<section class="card" id="builds">
-<span class="tag">Index</span>
-<h2>All builds</h2>
-<div class="index">
-<a href="https://github.com/yashdashrath18/blobbo">Blobbo <span>Notes</span></a>
-<a href="https://github.com/yashdashrath18/gathri">Gathri <span>Marketplace</span></a>
-<a href="https://github.com/yashdashrath18/anonadda">AnonAdda <span>Community</span></a>
-<a href="https://github.com/yashdashrath18/studyloot">StudyLoot <span>Study exchange</span></a>
-<a href="https://github.com/yashdashrath18/vublo">Vublo <span>Media player</span></a>
-<a href="https://github.com/yashdashrath18/aevlo">Aevlo <span>Breathing</span></a>
-<a href="https://github.com/yashdashrath18/torch">Torch <span>Utility</span></a>
-<a href="https://github.com/yashdashrath18/alarm">Alarm <span>Utility</span></a>
-<a href="https://github.com/yashdashrath18/expense-log">Expense Log <span>Budget</span></a>
-<a href="https://github.com/yashdashrath18/habit-tracker">Habit Tracker <span>Streaks</span></a>
-<a href="https://github.com/yashdashrath18/art-and-design">Art and Design <span>Drawing</span></a>
-<a href="https://github.com/yashdashrath18/snake">Snake <span>Game</span></a>
-<a href="https://github.com/yashdashrath18/minesweeper">Minesweeper <span>Game</span></a>
-<a href="https://github.com/yashdashrath18/tic-tac-toe">Tic-Tac-Toe <span>Game</span></a>
-<a href="https://github.com/yashdashrath18/asmr-farmer-simulator">ASMR Farmer Simulator <span>Game</span></a>
-<a href="https://github.com/yashdashrath18/CPP-Programs">CPP-Programs <span>C++</span></a>
+<section id="about">
+<div class="split">
+<div>
+<p class="label">About me</p>
+<h2>Developer.<br>Builder.<br>Offline-first.</h2>
+<p><strong style="color:#fff">Blending clean interfaces with real product proof.</strong></p>
+<p>I build in TypeScript and React Native, ship showcase pages for every app, and mark status honestly: built, locally verified, phone testing pending, private, or open source.</p>
+<a class="btn orange" href="https://github.com/yashdashrath18">View GitHub <i>↗</i></a>
 </div>
-<p>Showcase repositories contain no app source code.</p>
-</section>
-
-<section class="card" id="open-source">
-<span class="tag">Open source</span>
-<h2>Shipped tools, MIT licensed.</h2>
-<article class="case"><div class="when">MIT · Live</div><div>
-<h3><a href="https://github.com/yashdashrath18/sketlo">Sketlo</a></h3>
-<p>Doodle-style new tab for Brave with modes, dock, widgets, notes and local-first privacy. Full source public.</p>
-<div class="chips"><span class="chip">Browser extension</span><span class="chip">Local-first</span><span class="chip">MIT</span></div></div></article>
-<article class="case"><div class="when">MIT · Live</div><div>
-<h3><a href="https://github.com/yashdashrath18/approval-guard">approval-guard</a></h3>
-<p>Agent skill that stops an AI agent publishing the wrong draft. Original workflow, public source.</p>
-<div class="chips"><span class="chip">AI agents</span><span class="chip">Skill</span><span class="chip">MIT</span></div></div></article>
-</section>
-
-<section class="card" id="now">
-<span class="tag">Now</span>
-<h2>Current focus</h2>
-<div class="now">
-<div><b>21</b><p>real builds with logos, showcases and honest status</p></div>
-<div><b>2</b><p>open-source releases live: Sketlo and approval-guard</p></div>
-<div><b>Next</b><p>phone testing, then store release preparation</p></div>
+<img class="about-img" src="assets/profile-banner-3d-ad.png" alt="All 21 builds as 3D logo blocks">
 </div>
 </section>
 
-<section class="card" id="contact">
-<span class="tag">Contact</span>
-<h2>Build something real.</h2>
-<p>Open to tech internships and product collaborations. No contact form, just reach out.</p>
-<div class="social">
-<a class="pill primary" href="mailto:yashdashrath18@gmail.com">Email Yash</a>
-<a class="pill" href="https://github.com/yashdashrath18">GitHub</a>
-<a class="pill" href="https://www.linkedin.com/in/yash-dashrath">LinkedIn</a>
+<section id="work">
+<p class="label">Behind the builds</p>
+<div class="split">
+<h2>Shaping software that works anywhere.</h2>
+<div>
+<p>I'm a developer focused on building clean, intuitive products that solve real problems without needing the cloud.</p>
+<a class="btn orange" href="#contact">Get in touch <i>↗</i></a>
+</div>
+</div>
+<div class="grid" style="margin-top:36px">
+<article class="card"><p class="status">App · Phone testing pending</p><h3><a href="https://github.com/yashdashrath18/thick">Thick</a></h3><p>ASMR calculator where every key press answers with sound and haptics.</p><div class="chips"><span class="chip">TypeScript</span><span class="chip">React Native</span><span class="chip">Expo</span></div></article>
+<article class="card"><p class="status">App · Device testing pending</p><h3><a href="https://github.com/yashdashrath18/arxlo">Arxlo</a></h3><p>Research reader for arXiv papers, public-domain books and RSS, with highlights and offline saving.</p><div class="chips"><span class="chip">TypeScript</span><span class="chip">React Native</span><span class="chip">Offline</span></div></article>
+<article class="card"><p class="status">Game · Private development</p><h3>Harvest Lane 3D</h3><p>Original 3D farming and market tycoon. Private while it moves toward store release. No public play link.</p><div class="chips"><span class="chip">Three.js</span><span class="chip">TypeScript</span><span class="chip">Private</span></div></article>
+<article class="card"><p class="status">Open source · MIT</p><h3><a href="https://github.com/yashdashrath18/sketlo">Sketlo</a></h3><p>Doodle-style new tab for Brave with modes, dock, widgets, notes and local-first privacy.</p><div class="chips"><span class="chip">Extension</span><span class="chip">Local-first</span><span class="chip">MIT</span></div></article>
 </div>
 </section>
 
-<footer>Yash Dashrath · Pune, India · Updated December 2026</footer>
-</main>
+<section>
+<p class="label" style="text-align:center">Proof</p>
+<h2 style="text-align:center">Simple numbers.<br>Real builds.</h2>
+<div class="stats">
+<div class="stat"><b>21</b><p>real builds with logos and showcases</p></div>
+<div class="stat hot"><b>2</b><p>open-source releases live: Sketlo and approval-guard</p></div>
+<div class="stat"><b>Next</b><p>phone testing, then store release preparation</p></div>
+</div>
+</section>
+
+<section id="builds">
+<p class="label">Recent work</p>
+<div class="split">
+<h2>Latest projects &amp; builds.</h2>
+<p>A look at what I've been building lately: apps, games and tools with honest status on each one.</p>
+</div>
+<div class="list" style="margin-top:30px">
+<a class="row" href="https://github.com/yashdashrath18/ruvlo"><div><p class="status">App</p><h3>Ruvlo</h3><span>32 offline tools in one native app</span></div><span>2026</span></a>
+<a class="row" href="https://github.com/yashdashrath18/bitevlo"><div><p class="status">Game</p><h3>Bitevlo</h3><span>Manual clutch driving game, phone playtest pending</span></div><span>2026</span></a>
+<a class="row" href="https://github.com/yashdashrath18/approval-guard"><div><p class="status">Open source</p><h3>approval-guard</h3><span>Agent skill that stops publishing the wrong draft</span></div><span>2026</span></a>
+<a class="row" href="https://github.com/yashdashrath18/xevlo"><div><p class="status">App</p><h3>Xevlo</h3><span>Offline Pomodoro focus timer</span></div><span>2026</span></a>
+<a class="row" href="https://github.com/yashdashrath18/blobbo"><div><p class="status">App</p><h3>Blobbo</h3><span>Calm notes on dotted paper</span></div><span>2026</span></a>
+<a class="row" href="https://github.com/yashdashrath18/gathri"><div><p class="status">App</p><h3>Gathri</h3><span>Campus marketplace</span></div><span>2026</span></a>
+</div>
+<p>More builds on GitHub: AnonAdda, StudyLoot, Vublo, Aevlo, Torch, Alarm, Expense Log, Habit Tracker, Art and Design, Snake, Minesweeper, Tic-Tac-Toe and ASMR Farmer Simulator. Showcase repositories contain no app source code.</p>
+</section>
+
+<div class="cta" id="contact">
+<p class="label" style="color:#ffe1d1">Contact</p>
+<h2>Let's build something meaningful together.</h2>
+<p>Open to tech internships and product collaborations in Pune and remote.</p>
+<a class="btn" href="mailto:yashdashrath18@gmail.com">Get in touch <i>↗</i></a>
+</div>
+
+<footer>
+<span>Yash Dashrath · Pune, India</span>
+<span><a href="https://github.com/yashdashrath18">GitHub</a> · <a href="https://www.linkedin.com/in/yash-dashrath">LinkedIn</a> · <a href="https://x.com/yashdashrath">X</a> · <a href="https://www.instagram.com/madebyyassh/">@madebyyassh</a></span>
+<span>Updated December 2026</span>
+</footer>
 </div>
 </body>
 </html>
